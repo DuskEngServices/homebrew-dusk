@@ -1,9 +1,9 @@
 cask "dusk" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.27.0"
-  sha256 arm:   "96f8d576b36b31233548889decd2f1fe1e91dc648527ccb81b0e7ccdba4ba3ac",
-         intel: "af204bb22ab9ee28d01a85b20b9e2fd41a0b634d36b5575a138767d187966e1e"
+  version "0.28.0"
+  sha256 arm:   "4349df05cecfe92c7a81fb35ff91f739991bd62d41a64c63e003d2dbb60124e0",
+         intel: "3baca294f3a379c41e33cb845de41ab517931669eaec8ca2caa5bc7770b24ea9"
 
   url "https://github.com/DuskEngServices/dusk/releases/download/v#{version}/Dusk-#{version}-#{arch}.dmg"
   name "Dusk"
